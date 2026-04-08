@@ -1,0 +1,43 @@
+{
+  "session_id": "20240408-165700-blockchain",
+  "topic": "区块链基础",
+  "date": "2024-04-08",
+  "duration_minutes": 10,
+  "mode": "rapid-mastery",
+  "mastery_level": 8,
+  "concepts": [
+    {
+      "name": "区块与链",
+      "definition": "数据像积木一样连接成链条",
+      "analogy": "班级日记本，每页连着上一页",
+      "mastery": 9
+    },
+    {
+      "name": "分布式账本",
+      "definition": "多人同时记账，不是一个人管",
+      "analogy": "全村每户都有账本",
+      "mastery": 9
+    },
+    {
+      "name": "不可篡改",
+      "definition": "写上去的数据改不了",
+      "analogy": "百万字小说，改一章后面全要重写",
+      "mastery": 9
+    }
+  ],
+  "feynman_explanation": "区块链就像一个用锁链串起来的日记本，每一页都写着上一页的编号，如果有人想偷偷改掉前面某一页，后面的所有页就都对不上了。",
+  "quiz_results": [
+    {"question": "第3页被改后会发生什么？", "correct": true, "user_answer": "第4页指纹对不上，整条链发现不一致"},
+    {"question": "哈希（指纹）起什么作用？", "correct": true, "user_answer": "内容的唯一身份证，改一个字就变"},
+    {"question": "坏人控制6户/10户能篡改吗？", "correct": true, "user_answer": "能，超过51%就能伪造共识"},
+    {"question": "分布式账本的缺点？", "correct": true, "user_answer": "同步慢、耗能高、存储成本大"}
+  ],
+  "reflection": {
+    "gains": "理解了分布式系统的信任机制，用效率换安全的设计思想",
+    "questions": "PoW 和 PoS 的具体区别还不清楚",
+    "difficult_concepts": ["共识机制细节"]
+  },
+  "tags": ["区块链", "分布式系统", "入门"],
+  "next_steps": ["共识机制", "智能合约", "实际体验转账"],
+  "source": "Claude rapid-mastery skill"
+}

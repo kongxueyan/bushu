@@ -1,0 +1,9 @@
+{
+  "repo_path": "C:\\Users\\雨亭\\bushu-learning",
+  "remote_url": "https://github.com/kongxueyan/bushu.git",
+  "auto_push": false,
+  "commit_message_template": "feat: 添加 {topic} 学习记录 ({duration}min)",
+  "file_name_template": "{date}-{topic-slug}.md",
+  "include_raw_conversation": true,
+  "generate_stats": true
+}
